@@ -1,0 +1,21 @@
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+
+body {
+  background-color: #0d1117; /* Fondo oscuro por si la imagen no llena la pantalla */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* Evita que se pueda hacer scroll */
+}
+
+.imagen-pergamino {
+  width: 100%;
+  max-width: 100vw;
+  height: 100vh;
+  object-fit: contain; /* Mantiene la imagen entera sin recortarla */
+}
